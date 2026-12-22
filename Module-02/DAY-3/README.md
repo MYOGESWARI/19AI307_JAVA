@@ -26,12 +26,34 @@ To create a java program to read 5 values and display the all 5 values from arra
  ```
 /*
 Program to implement a Single Array using Java
-Developed by: 
-RegisterNumber:  
+Developed by: M YOGESWARI
+RegisterNumber:  212224040373
 */
 ```
 
 ## Sourcecode.java:
+
+```
+import java.util.*;
+public class ArrayExample{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int[] arr = new int[3];
+        System.out.println("One dimensional array elements are");
+        for(int i=0;i<arr.length;i++)
+        {
+            arr[i]=sc.nextInt();
+        }
+        for(int i=0;i<arr.length;i++)
+        {
+            System.out.println(+arr[i]);
+        }
+
+    }
+}
+
+```
+
 
 
 
@@ -41,6 +63,7 @@ RegisterNumber:
 
 ## OUTPUT:
 
+<img width="1123" height="447" alt="439140024-0fecd7ed-650a-4bc3-a48b-5d45858a49ad" src="https://github.com/user-attachments/assets/8c6ce8a7-7fc6-4651-8d3e-582850f7eec6" />
 
 
 ## RESULT:
