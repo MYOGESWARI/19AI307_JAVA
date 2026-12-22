@@ -22,20 +22,43 @@ To create a java program that returns the sum of all the values in a 2D array.
  ```
 /*
 Program to implement a Multi Dimensional Array using Java
-Developed by: 
-RegisterNumber:  
+Developed by: M YOGESWARI
+RegisterNumber:  212224040373
 */
 ```
 
 ## Sourcecode.java:
 
-
-
-
-
+```
+public class Main
+{
+    public static void sum(int[][] arr)
+    {
+        int sum = 0;
+        for(int i = 0; i < arr.length; i++)
+        {
+            for(int j = 0; j < arr[0].length; j++)
+            {
+                sum = sum + arr[i][j];
+            }
+        }
+        System.out.print("Sum of all elements is: " + sum);
+    }
+    public static void main(String[] args)
+    {
+        int[][] arr = {
+                {1, 2, 3, 4, 5},
+                {2, 4, 6, 8, 10},
+                {1, 3, 5, 7, 9}
+        };
+        sum(arr);
+    }
+}
+```
 
 
 ## OUTPUT:
+<img width="792" height="180" alt="439141400-108812d2-837f-4a74-b6a5-78a08269156b" src="https://github.com/user-attachments/assets/2bd4d49d-7391-48b4-8e45-3d1e5a790521" />
 
 
 
