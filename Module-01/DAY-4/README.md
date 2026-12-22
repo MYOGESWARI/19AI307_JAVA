@@ -24,21 +24,53 @@ b)	Call the 'calculateArea' method on the 'rectangle' object
  ```
 /*
 Program to implement a User Defined Method using Java
-Developed by: 
-RegisterNumber:  
+Developed by: M YOGESWARI 
+RegisterNumber:  212224040373
 */
 ```
 
 ## Sourcecode.java:
-
-
-
-
-
+```
+import java.util.*;
+public class Main
+{
+    public static void main(String args[])
+    {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int[] arr=new int[n];
+        for(int i=0;i<n;i++)
+        {
+            arr[i]=sc.nextInt();
+        }
+        int key=sc.nextInt();
+        int index=-1;
+        for(int i=0;i<n;i++)
+        {
+            if(arr[i]==key)
+            {
+                index=i;
+                break;
+            }
+        }
+        
+        if(index!=-1)
+        {
+            
+            System.out.println(index);
+        }
+        else{
+            System.out.println("Element not found");
+        }
+    }
+}
+```
 
 
 ## OUTPUT:
 
+
+<img width="537" height="516" alt="730743387-ddf330f6-7add-46c9-bd6c-4ba01ce607db" src="https://github.com/user-attachments/assets/d691c07c-f114-4d13-8a86-ebcfaf339df7" />
 
 
 ## RESULT:
