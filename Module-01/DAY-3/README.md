@@ -28,14 +28,30 @@ RegisterNumber:
 
 ## Sourcecode.java:
 
+```
 
-
-
-
-
+import java.util.*;
+public class TrianglePattern
+{
+    public static void main(String args[])
+    {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        for (int i = 1; i <= n; i++) 
+        {         
+            for (int j = 1; j <= i; j++) 
+            {      
+                System.out.print("* ");
+            }
+            System.out.println();              
+        }
+    }
+}
+```
 
 ## OUTPUT:
 
+<img width="399" height="395" alt="730742014-82aeffe9-4775-4a84-a440-753d9d582b88" src="https://github.com/user-attachments/assets/30a5049d-768f-4e2a-908c-62d06eca5b0e" />
 
 
 ## RESULT:
