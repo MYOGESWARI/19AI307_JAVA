@@ -1,4 +1,4 @@
-# Ex.No:4(A)  JAVA CONSTRUCTOR
+Ex.No:4(A)  JAVA CONSTRUCTOR
 ## AIM:
 To create a Java program using constructor to print the circumference of rectangle.[l=5,w=6]
 
@@ -27,14 +27,35 @@ RegisterNumber:
 
 ## Sourcecode.java:
 
-
-
-
+```
+import java.util.*;
+class Car 
+{
+	String brand;
+    Car(String a)
+    {
+        brand = a;
+	}
+	public String getBrand() 
+	{
+	    return (brand);
+	}
+}
+public class Sample 
+{
+	public static void main(String[] args) 
+	{
+        Car l = new Car("Apple");
+        System.out.print(l.getBrand());
+	}
+}
+```
 
 
 
 ## OUTPUT:
 
+<img width="491" height="115" alt="443247219-51c5ce08-5f9a-414d-879b-d7223ac041bd" src="https://github.com/user-attachments/assets/fdb8bf56-64ec-4624-9907-f2d898e396b2" />
 
 
 ## RESULT:
