@@ -21,21 +21,36 @@ To create a java program for calculate cube of a number using static method.
  ```
 /*
 Program to implement a Static method using Java
-Developed by: 
-RegisterNumber:  
+Developed by: M YOGESWARI 
+RegisterNumber:  212224040373
 */
 ```
 
 ## Sourcecode.java:
+```
+import java.util.Scanner;
 
+public class CubeCalculator {
 
+    public static int calculateCube(int number) {
+        return number * number * number;
+    }
 
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        int inputNumber = scanner.nextInt();
+        int cube = calculateCube(inputNumber);
+        System.out.println("Cube is: " + cube);
 
-
+        scanner.close();
+    }
+}
+```
 
 
 ## OUTPUT:
 
+<img width="406" height="250" alt="647180430-db199f8b-cd5e-4673-965e-6249c6522642" src="https://github.com/user-attachments/assets/858e9cad-7a17-4b1d-8c23-e1ccbc011c67" />
 
 
 ## RESULT:
