@@ -18,21 +18,41 @@ To create a java program to read input and print length of the string in java.
  ```
 /*
 Program to implement a String and its Operations using Java
-Developed by: 
-RegisterNumber:  
+Developed by: M YOGESWARI
+RegisterNumber:  212224040373
 */
 ```
 
 ## Sourcecode.java:
 
+```
+import java.util.Scanner;
 
+public class StringEqualityCheck {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
 
+        
+        
+        String string1 = scanner.nextLine();
 
+       
+        String string2 = scanner.nextLine();
 
+        
+        boolean areEqual = string1.equals(string2);
 
+       
+        System.out.println(areEqual);
+
+        scanner.close();
+    }
+}
+```
 
 ## OUTPUT:
 
+<img width="513" height="238" alt="443107581-efe35baa-fdd2-4dea-a602-c54201aee16d" src="https://github.com/user-attachments/assets/c0ac09d7-9efb-4356-aa73-731138479f6e" />
 
 
 ## RESULT:
