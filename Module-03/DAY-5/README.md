@@ -16,13 +16,31 @@ To write a Java program that creates a StringBuilder object using a given string
  ```
 /*
 Program to implement a StringBuilder Object Reference in Java
-Developed by: 
-RegisterNumber:  
+Developed by: M YOGESWARI 
+RegisterNumber:  212224040373
 */
 ```
 
 ## Sourcecode.java:
 
+```
+
+import java.util.Scanner;
+
+public class StringBuilderAppend {
+
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        String input = scanner.nextLine();
+        scanner.close();
+
+        StringBuilder sb1 = new StringBuilder(input); // Initialize with input
+        sb1.append("s");
+
+        System.out.println("sb1 = " + sb1.toString());
+    }
+}
+```
 
 
 
@@ -30,6 +48,9 @@ RegisterNumber:
 
 
 ## OUTPUT:
+
+
+<img width="396" height="133" alt="443228334-a4d4c276-cb4b-497b-9c75-2ec65537a593" src="https://github.com/user-attachments/assets/ea300049-0859-47f2-815c-d87bb5adabf3" />
 
 
 
