@@ -26,12 +26,37 @@ To write a parameterized constructor in the Employee class that initializes name
  ```
 /*
 Program to implement a Parameterized Constructor Using Java
-Developed by: 
-RegisterNumber:  
+Developed by: YOGESWARI M
+RegisterNumber:  212224040373
 */
 ```
 
 ## Sourcecode.java:
+
+```
+class Student {
+String name;
+String dept;
+Student(String n,String d)
+{
+    this.name=n;
+    this.dept=d;
+}
+public void getName(){
+    System.out.println(name);
+}
+public void getDept(){
+    System.out.println(dept);
+}
+}
+public class Sample{
+    public static void main(String[] args){
+        Student obj=new Student("Antony","AIML");
+        obj.getName();
+        obj.getDept();
+    }
+}
+```
 
 
 
@@ -40,6 +65,8 @@ RegisterNumber:
 
 
 ## OUTPUT:
+
+<img width="521" height="171" alt="443252888-355a1bb0-9995-4a37-8a79-c9930975fb24" src="https://github.com/user-attachments/assets/2a7ccbc3-dfd3-4ba5-a05a-325ff4f72929" />
 
 
 
