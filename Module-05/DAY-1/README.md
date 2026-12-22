@@ -26,22 +26,50 @@ To Create a java program to display name and location of the employee and use th
  ```
 /*
 Program to implement a Data Hiding & Encapsulation using Java
-Developed by: 
-RegisterNumber:  
+Developed by: M YOGESWARI
+RegisterNumber:  212224040373
 */
 ```
 
 ## Sourcecode.java:
 
+```
+import java.util.*;
+class vehicle {
+ private String vName;
+ private String vlocation;
+ public String getvName() {
+  return vName;
+ }
+ public void setvName(String vName) {
+  this.vName = vName;
+ }
+ public String getLocation() {
+  return vlocation;
+ }
+ public void setLocation(String vlocation) {
+  this.vlocation = vlocation;
+ }
+}
+
+public class EmployeMain {
+ public static void main(String[] args) {
+    Scanner sc=new Scanner(System.in);
+  vehicle employee = new vehicle();
+  employee.setvName(sc.nextLine());
+  employee.setLocation(sc.nextLine());
+  System.out.println(employee.getvName());
+  System.out.println(employee.getLocation());
+ }
+}
 
 
-
-
-
+```
 
 ## OUTPUT:
 
 
+<img width="452" height="305" alt="439323909-96f1a565-1508-431c-8bb2-0e108ce13dd3" src="https://github.com/user-attachments/assets/1f53d82e-f848-46db-b6ad-47bc0d432175" />
 
 ## RESULT:
 Thus , the  java program to display name and location of the employee and use the encapsulation concepts executed successfully.
