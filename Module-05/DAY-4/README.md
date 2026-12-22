@@ -1,4 +1,4 @@
-# Ex.No:5(D) IS-A RELATIONSHIP AND HAS-A RELATIONSHIP
+Ex.No:5(D) IS-A RELATIONSHIP AND HAS-A RELATIONSHIP
 ## AIM:
    To Create a java program to find factorial of number using class and object concepts and apply the has-a relationship.
  
@@ -19,12 +19,44 @@
  ```
 /*
 Program to implement a IS-A RELATIONSHIP AND HAS-A RELATIONSHIP using Java
-Developed by: 
-RegisterNumber:  
+Developed by: M YOGESWARI
+RegisterNumber:  212224040373
 */
 ```
 
 ## Sourcecode.java:
+
+```
+import java.util.*;
+import java.util.Scanner;
+class s1{
+    void Oddsum(int number)
+    {
+	int i = 1, sum = 0;
+	while(i <= number) 
+        {
+            sum += i;
+            i++;
+        }
+ 
+    System.out.println("Sum = " + sum);
+    } 
+
+ 
+}
+
+public class Odd_sum{
+	public static void main(String args[])
+	{
+	   int number;  
+      
+      Scanner sc = new Scanner(System.in);
+      number=sc.nextInt();
+      s1 obj=new s1();
+      obj.Oddsum(number);
+	}
+}
+```
 
 
 
@@ -33,6 +65,7 @@ RegisterNumber:
 
 
 ## OUTPUT:
+<img width="402" height="250" alt="442042078-d2bdb78c-2179-410d-bafb-bc39849f3944" src="https://github.com/user-attachments/assets/f767f44d-31dc-497c-8821-d5bbde4f07e3" />
 
 
 
