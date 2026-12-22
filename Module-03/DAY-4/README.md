@@ -28,13 +28,24 @@ RegisterNumber:
 
 ## Sourcecode.java:
 
+```
 
 
-
-
+import java.util.StringTokenizer;  
+public class Demo{  
+ public static void main(String args[]){  
+   StringTokenizer st = new StringTokenizer("My name is Java Programming"," ");  
+     while (st.hasMoreTokens()) {  
+         System.out.println(st.nextToken());  
+     }  
+   }  
+}
+```
 
 
 ## OUTPUT:
+
+<img width="527" height="175" alt="443229761-34a4623a-76a0-4432-83e5-09eb0385cf91" src="https://github.com/user-attachments/assets/4aae1a0c-ce84-415c-847d-40500123949b" />
 
 
 
