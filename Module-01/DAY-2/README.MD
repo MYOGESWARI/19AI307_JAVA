@@ -24,22 +24,41 @@ b)	If the condition is false, print "false" using the 'print' method of 'System.
  ```
 /*
 Program to implement a variable and operators using Java
-Developed by: 
-RegisterNumber:  
+Developed by: YOGESWARI M
+RegisterNumber:  212224040373
 */
 ```
 
 ## Sourcecode.java:
 
 
+```
+import java.util.*;
+public class Demo
+{
+    public static void main(String args[])
+    {
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+       if (a >= 2 && a <= 6 && a % 2 == 0) {
+            System.out.println("Lights flicker");
+        } else if (a>= 7 && a <= 11 && a % 2 != 0) {
+            System.out.println("Lights off");
+        } else if (a == 12) {
+            System.out.println("Lights red");
+        } else {
+            System.out.println("Dark house");
+        }
+    }
+}
 
-
+```
 
 
 
 ## OUTPUT:
 
-
+"C:\Users\admin\Downloads\730739781-e44495fc-4e11-4cb2-bda6-1e86bc99fe15.png"
 
 ## RESULT:
 Thus, the Java program to get values of variables 'a' and 'b' and then check if both the conditions 'a < 50' and 'a < b' are true is created successfully.
